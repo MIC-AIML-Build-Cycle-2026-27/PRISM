@@ -1,6 +1,8 @@
-# PRISM — Simple Plan (start here)
+# PRISM — Simple Plan (legacy)
 
-This is the beginner-friendly version. Read this first, then use [plan.md](plan.md) when you need exact details.
+> **Legacy note:** This describes the earlier Option B plan. The current plan is [plan.md](plan.md). Do not use this file for new work.
+
+This was the beginner-friendly version. Read [plan.md](plan.md) for the current product and technical plan.
 
 ---
 
